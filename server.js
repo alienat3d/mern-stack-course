@@ -25,6 +25,7 @@ app.use("/", require("./routes/root"));
 // (Go to [routes/userRoutes.js])
 app.use("/users", require("./routes/userRoutes"));
 // 4.4.1 So, we'll create here another middleware for the "notesRoutes" at first.
+// (Go to [routes/notesRoutes.js])
 app.use("/notes", require("./routes/notesRoutes"));
 
 app.all("*", (req, res) => {
